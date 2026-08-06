@@ -1,7 +1,7 @@
 # 🥟 Baozi Store - API REST
 
 API REST simples desenvolvida para o gerenciamento de clientes, produtos e pedidos da **Baozi Store**, uma loja especializada na venda de pão chinês tradicional.
-Projeto desenvolvido como Atividade Prática da disciplina de **Desenvolvimento Web Back-End** do curso de Desenvolvimento Web Back-End no **Centro Universitário Internacional UNINTER**.
+Projeto desenvolvido como Atividade Prática da disciplina de **Desenvolvimento Web Back-End** do curso de Desenvolvimento Web Back-End na **UNINTER**.
 
 ## 📐 Arquitetura do Projeto
 
