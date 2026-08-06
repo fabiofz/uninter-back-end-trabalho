@@ -1,3 +1,7 @@
+# Identificação #
+FÁBIO FRANZONI
+RU: 4581594
+
 # 🥟 Baozi Store - API REST
 
 API REST simples desenvolvida para o gerenciamento de clientes, produtos e pedidos da **Baozi Store**, uma loja especializada na venda de pão chinês tradicional.
